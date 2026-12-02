@@ -7,6 +7,8 @@
 > **C6 Web Application 挑战交付物**
 > - 在线应用（app 链接）：https://idle-asset-platform.app.workbuddy.host/?sharecode=SLUWH4EXLI
 > - 仓库（repo 链接）：https://github.com/Peak-romance/c6-idle-asset-platform
+> - 演示（demo）：[`demo.md`](./demo.md)（5 分钟演示动线 + 测试账号；在线应用即 demo）
+> - AI 日志：[`AI日志.md`](./AI日志.md)（AI 协作过程、关键决策与可追溯链路）
 > - 端到端冒烟测试：**91 / 91 项断言通过**
 > - 单端口部署：新增 `serve.py`（对外仅暴露一个 `$PORT` 端口，内部拉起后端并反代 `/api`、`/uploads`），便于云托管 / 发布。
 
